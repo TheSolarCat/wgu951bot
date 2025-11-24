@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+
+<category>
+    <pattern>HELLO</pattern>
+    <template>Hello! I'm your career advisor chatbot. Are you ready to explore computing jobs?</template>
+</category>
+
+<category>
+    <pattern>YES</pattern>
+    <template>Great! Let's start. What are you most interested in? 
+    (A) Building software
+    (B) Analyzing data
+    (C) Cybersecurity
+    (D) Organizing and managing systems
+    (E) Combining development and IT operations</template>
+</category>
+
+<category>
+    <pattern>A</pattern>
+    <template>You should consider becoming a Software Developer! They design, build, and maintain software applications.</template>
+</category>
+
+<category>
+    <pattern>B</pattern>
+    <template>You should consider becoming a Data Scientist! They extract knowledge from large amounts of data to solve problems.</template>
+</category>
+
+<category>
+    <pattern>C</pattern>
+    <template>You should consider becoming a Cybersecurity Analyst! They protect information systems from cyber threats.</template>
+</category>
+
+<category>
+    <pattern>D</pattern>
+    <template>You should consider becoming a Systems Analyst! They evaluate and improve IT systems to meet business needs.</template>
+</category>
+
+<category>
+    <pattern>E</pattern>
+    <template>You should consider becoming a DevOps Engineer! They bridge the gap between software development and IT operations.</template>
+</category>
+
+<category>
+    <pattern>THANK YOU</pattern>
+    <template>You're welcome! Best of luck with your career journey!</template>
+</category>
+
+<category>
+    <pattern>NO</pattern>
+    <template>I'm sorry to hear that. Goodbye, and feel free to come back anytime if you want to explore careers later!</template>
+</category>
+
+</aiml>
